@@ -26,11 +26,11 @@ describe('Icon', () => {
     const icons = [...container.querySelectorAll<HTMLElement>('.nt-icon')]
     expect(icons.map((e) => e.style.fontSize)).toEqual(['22px', '20px', '16px', '14px', '13px'])
     expect(icons.map((e) => e.style.fontVariationSettings)).toEqual([
-      "'FILL' 0, 'wght' 300",
-      "'FILL' 0, 'wght' 300",
-      "'FILL' 0, 'wght' 400",
-      "'FILL' 0, 'wght' 500",
-      "'FILL' 1, 'wght' 500",
+      '"FILL" 0, "wght" 300',
+      '"FILL" 0, "wght" 300',
+      '"FILL" 0, "wght" 400',
+      '"FILL" 0, "wght" 500',
+      '"FILL" 1, "wght" 500',
     ])
   })
 })
