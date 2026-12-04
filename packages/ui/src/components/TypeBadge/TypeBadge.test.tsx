@@ -48,7 +48,7 @@ describe('TypeBadge', () => {
   test('a superseded ADR is a hollow diamond', () => {
     const { container } = renderUi(<TypeBadge type="adr" hollow />)
     const glyph = container.querySelector<HTMLElement>('.nt-type-glyph')
-    expect(glyph?.style.background).toBe('transparent')
+    expect(glyph?.style.backgroundColor).toBe('transparent')
     expect(glyph?.style.border).toContain('1.5px solid')
   })
 
